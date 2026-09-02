@@ -1,4 +1,4 @@
-Welcome to the wik for CIGIL!
+Welcome to the wiki for CIGIL!
 
 [General Info](CIGIL-Info)
 
