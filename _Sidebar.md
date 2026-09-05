@@ -4,7 +4,7 @@
 - [[Home]]
 
 
-<summary><b>Technology Developments</b></summary>
 <details open>
+<summary><b>Technology Developments</b></summary>
 [[MAKE|Multimaterial Additive Kinetic Extruder]]
 </details>
