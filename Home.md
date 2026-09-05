@@ -1,7 +1,5 @@
 ![Logo](https://github.com/WDE21/CIGIL-Game-Wiki/blob/main/Wiki%20Images/Logo.png)
 
-Welcome to the wiki for CIGIL!
-
 CIGIL is a collaborative speculative hard sci-fi worldbuilding and role-play project following humanity's first interstellar colony.
 
 It is not turn-based, and runs continually. During the setup phase, actions are retroactive to the defined "start" date of the colony. Afterwards, everything happens in "real time" with every irl day corresponding to an in-universe timeline.
