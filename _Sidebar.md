@@ -12,7 +12,7 @@
 </details>
 
 <details open>
-<summary><b>Technology Developments</b></summary>
+<summary><b>Technology</b></summary>
 [[MAKE|Multimaterial Additive Kinetic Extruder]]
 </details>
 
