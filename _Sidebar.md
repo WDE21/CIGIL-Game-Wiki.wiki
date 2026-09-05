@@ -3,7 +3,9 @@
 <details open>
 <summary><b>General</b></summary>
 - [[Home]]
+<br>
 - [[General Info|CIGIL-Info]]
+<br>
 - [[Rules]]
 </details>
 
