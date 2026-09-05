@@ -3,6 +3,8 @@
 <details open>
 <summary><b>General</b></summary>
 - [[Home]]
+- [General Info](CIGIL-Info)
+- [Rules](Rules)
 </details>
 
 <details open>
