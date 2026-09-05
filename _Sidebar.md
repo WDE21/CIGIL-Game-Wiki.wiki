@@ -1,8 +1,9 @@
 ### Navigation
 
+<details open>
 <summary><b>General</b></summary>
 - [[Home]]
-
+</details>
 
 <details open>
 <summary><b>Technology Developments</b></summary>
